@@ -1,0 +1,60 @@
+{
+  "name": "dsh-fleet-subagent-grok",
+  "description": "One-shot Fleet subagent for DeepSeek Harness using the native Grok Build ACP server",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1",
+    "@deepseek-ai/dsh-subagent": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-subprocess": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-timeout": "0.3.0-rc.4"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-brand": "0.3.0-rc.4",
+    "@deepseek-ai/schemastery": "~3.20.1",
+    "@deepseek-ai/dsh-tool-subagent": "0.3.0-rc.4"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1",
+    "@deepseek-ai/dsh-subagent": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-subprocess": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-timeout": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-subprocess-local": "0.3.0-rc.4",
+    "@types/node": "^24.0.0",
+    "tsdown": "^0.22.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.0.0"
+  },
+  "icon": "./icon.svg",
+  "engines": {
+    "node": ">=24",
+    "dsh": "0.3.0-rc.4"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsdown",
+    "check": "npm run typecheck && npm test && npm run build"
+  }
+}

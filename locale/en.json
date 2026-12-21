@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Grok Build subagent",
+    "description": "Delegate one text task to the system Grok Build CLI in its native sandbox and return only the assistant reply."
+  }
+}

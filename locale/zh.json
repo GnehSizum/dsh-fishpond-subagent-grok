@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Grok Build 子智能体",
+    "description": "通过系统 Grok Build 和原生沙箱执行一次文本任务，仅返回助手答复。"
+  }
+}
