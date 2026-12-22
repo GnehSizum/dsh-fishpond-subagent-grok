@@ -1,6 +1,6 @@
 # dsh-fishpond-subagent-grok
 
-![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.4-blue?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-24%2B-3c873a?style=flat-square) ![Grok CLI](https://img.shields.io/badge/Grok%20CLI-1.0.116%2B-6b46c1?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.4-blue?style=flat) ![Node.js](https://img.shields.io/badge/Node.js-24%2B-3c873a?style=flat) ![Grok CLI](https://img.shields.io/badge/Grok%20CLI-1.0.116%2B-6b46c1?style=flat) ![License](https://img.shields.io/badge/license-MIT-green?style=flat)
 
 [English](README.md) | 简体中文
 
