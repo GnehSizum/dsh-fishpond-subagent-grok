@@ -1,6 +1,6 @@
 {
-  "name": "dsh-fleet-subagent-grok",
-  "description": "One-shot Fleet subagent for DeepSeek Harness using the native Grok Build ACP server",
+  "name": "dsh-fishpond-subagent-grok",
+  "description": "One-shot Fishpond subagent for DeepSeek Harness using the native Grok Build ACP server",
   "version": "0.1.0",
   "type": "module",
   "main": "lib/index.js",

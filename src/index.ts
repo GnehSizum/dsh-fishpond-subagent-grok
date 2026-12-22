@@ -5,10 +5,10 @@ import z from '@deepseek-ai/schemastery'
 import { isModel } from './acp.ts'
 import { startGrokRun } from './run.ts'
 
-export const name = 'dsh-fleet-subagent-grok'
+export const name = 'dsh-fishpond-subagent-grok'
 export const inject = ['subagents', 'subprocess']
 
-const defaultProvider = 'fleet-grok'
+const defaultProvider = 'fishpond-grok'
 const defaultTimeout = 900_000
 const sandboxes = ['workspace', 'read-only', 'strict'] as const
 const efforts = ['xhigh', 'high', 'medium', 'low'] as const

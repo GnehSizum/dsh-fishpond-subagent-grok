@@ -1,9 +1,9 @@
 - insert:
-    - id: fleet-subagent-grok
-      name: 'dsh-fleet-subagent-grok'
-    - id: tool-fleet-subagent-grok
+    - id: fishpond-subagent-grok
+      name: 'dsh-fishpond-subagent-grok'
+    - id: tool-fishpond-subagent-grok
       name: '@deepseek-ai/dsh-tool-subagent'
       config:
-        provider: fleet-grok
+        provider: fishpond-grok
         toolName: subagent_grok
         maxDepth: provider-managed

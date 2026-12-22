@@ -10,7 +10,7 @@ import { startGrokRun } from '../src/run.ts'
 const ctx = new Context()
 const runtime = new LocalSubprocessRuntime(ctx)
 const launch = vi.fn(runtime.spawn.bind(runtime))
-const override = 'DSH_FLEET_SUBAGENT_GROK_BIN'
+const override = 'DSH_FISHPOND_SUBAGENT_GROK_BIN'
 let cwd: string
 let bin: string
 let run: SubagentRun | undefined
@@ -30,7 +30,7 @@ require('node:net').createServer().listen(socket, () => {
     if (id === 2) respond({ id, result: { sessionId: 's', models: { currentModelId: 'grok-4.7' } } })
     if (id !== 3 || process.env.HANG) return
     const clean = process.env.HOME === process.cwd() && process.env.EXTRA === 'explicit' &&
-      !process.env.DSH_FLEET_SUBAGENT_GROK_BIN && !process.env.FIXTURE_API_KEY && !process.env.DSH_FIXTURE
+      !process.env.DSH_FISHPOND_SUBAGENT_GROK_BIN && !process.env.FIXTURE_API_KEY && !process.env.DSH_FIXTURE
     respond({ method: 'session/update', params: { sessionId: 's', update: {
       sessionUpdate: 'agent_message_chunk', content: { type: 'text', text: clean ? 'ok' : 'bad env' },
     } } })

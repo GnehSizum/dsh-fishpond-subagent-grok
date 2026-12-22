@@ -79,8 +79,8 @@ export async function startGrokRun(
   controller.signal.addEventListener('abort', interrupt, { once: true })
 
   async function execute() {
-    const { DSH_FLEET_SUBAGENT_GROK_BIN: override, ...env } = config.env
-    const command = override ?? process.env.DSH_FLEET_SUBAGENT_GROK_BIN ?? 'grok'
+    const { DSH_FISHPOND_SUBAGENT_GROK_BIN: override, ...env } = config.env
+    const command = override ?? process.env.DSH_FISHPOND_SUBAGENT_GROK_BIN ?? 'grok'
     // A stalled filesystem lookup need not observe abort until its next I/O completes.
     const bin = await Promise.race([
       subprocess.resolveExecutable(command, env, controller.signal),

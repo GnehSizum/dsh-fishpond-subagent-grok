@@ -10,7 +10,7 @@ import type { SubprocessHandle, SubprocessOutcome, SubprocessSpawnSpec } from '@
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import { apply, Config, inject, name } from '../src/index.ts'
 
-const override = 'DSH_FLEET_SUBAGENT_GROK_BIN'
+const override = 'DSH_FISHPOND_SUBAGENT_GROK_BIN'
 const initialization = { protocolVersion: 1, agentCapabilities: {}, _meta: { modelState: { currentModelId: 'grok-4.7' } } }
 const session = { sessionId: 's', models: { currentModelId: 'grok-4.7' } }
 const final = { id: 3, result: { stopReason: 'end_turn' } }
@@ -105,17 +105,17 @@ function cleaned() {
 }
 
 it('registers only a one-shot named provider and a uniquely named tool', () => {
-  expect(name).toBe('dsh-fleet-subagent-grok')
+  expect(name).toBe('dsh-fishpond-subagent-grok')
   expect(inject).toEqual(['subagents', 'subprocess'])
   const provider = register(Config({}))
-  expect(provider.name).toBe('fleet-grok')
+  expect(provider.name).toBe('fishpond-grok')
   expect(provider.capabilities).toBe(NO_START_CAPABILITIES)
   expect(provider.inheritsParentContext).toBe(false)
   expect(provider.continuable).toBeUndefined()
   expect(register({ providerName: 'other' }).name).toBe('other')
   const patch = readFileSync('cordis.patch.yml', 'utf8')
-  expect(patch.match(/id: .+/g)).toEqual(['id: fleet-subagent-grok', 'id: tool-fleet-subagent-grok'])
-  for (const field of [name, '@deepseek-ai/dsh-tool-subagent', 'provider: fleet-grok',
+  expect(patch.match(/id: .+/g)).toEqual(['id: fishpond-subagent-grok', 'id: tool-fishpond-subagent-grok'])
+  for (const field of [name, '@deepseek-ai/dsh-tool-subagent', 'provider: fishpond-grok',
     'toolName: subagent_grok', 'maxDepth: provider-managed']) expect(patch).toContain(field)
 })
 
