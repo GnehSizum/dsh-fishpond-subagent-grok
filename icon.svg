@@ -1,16 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Agent Fleet · Grok Build">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Agent Fleet · Grok">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2=".5" y2="1">
-      <stop stop-color="#68CEF8"/>
-      <stop offset="1" stop-color="#1478E8"/>
+    <linearGradient id="grok-fish" x1="20%" y1="10%" x2="50%" y2="100%">
+      <stop stop-color="#146FE4" offset="0"/>
+      <stop stop-color="#0F348C" offset="1"/>
     </linearGradient>
-    <linearGradient id="sea" x1="0" y1="0" x2=".4" y2="1">
-      <stop stop-color="#167AE8"/>
-      <stop offset="1" stop-color="#0F348C"/>
+    <linearGradient id="grok-mark" gradientUnits="userSpaceOnUse" x1="60" y1="40" x2="560" y2="600">
+      <stop stop-color="#55B7EF" offset="0"/>
+      <stop stop-color="#146FE4" offset="1"/>
     </linearGradient>
   </defs>
-  <path d="M38 11a11 11 0 1 0 3 8H31" fill="none" stroke="url(#sky)" stroke-width="5" stroke-linecap="round"/>
-  <path fill="url(#sky)" d="M49 4q1 6 7 7-6 1-7 7-1-6-7-7 6-1 7-7Z"/>
-  <path fill="url(#sea)" d="M6 39q5-8 18 0 5-3 10 0l-4 5q9 7 17-2-3-4 0-9 5 5 13 3-1 8-9 10C39 64 12 61 6 43q-1-2 0-4Z"/>
-  <circle cx="14" cy="42" r="1.8" fill="white"/>
+  <path transform="translate(18 4.25) scale(.04375)" fill="url(#grok-mark)"
+    d="M468.5 129.6 C434.3 104.9 384.4 85.3 329 85.1
+      C194.8 86 90.2 193 89.7 325 C89.3 366.1 100.2 398.6 106.6 414
+      C108 418 115.3 433.1 115.5 455 C116.2 522.8 39.8 572 0 628
+      L203.4 446 C175.4 419.3 151.9 379.2 152.3 325
+      C154.5 233.4 225.1 152.2 328 150 C350.7 149.7 373.3 153.3 396 163.2 Z
+      M640 13.2 L245.8 409.2 460 250.5 C469.4 243.3 484 245 490 257
+      C501.2 284.5 503.3 305.9 503.8 325 C503.8 422.9 423.9 501.6 328 499.9
+      C314.2 499.2 292.8 498.2 262 486.4 L189.6 520
+      C236.1 550.9 282.5 564.1 329 564.5 C460.7 565 568.9 456.7 568.1 325
+      C568.3 275.8 553.3 255.2 552.9 201 C552 123.7 599.2 73.1 640 13.2 Z"/>
+  <path transform="translate(32.5 43.5) scale(2.48) rotate(-11) translate(-12 -16)" fill="url(#grok-fish)"
+    d="M1.88 13.06 C2.56 20.75 10.87 25.44 16.28 19.8 Q16.86 19.18 17.57 19.31 C19.49 19.69 21.19 18.71 21.84 17.33 Q22.2 16.58 21.3 16.61 Q18.2 16.71 16.4 14.74 Q15.86 14.16 15.44 14.82 Q14.77 15.75 15.19 17.07 Q15.36 17.59 14.69 17.73 Q12.52 18.18 11.37 16.53 Q11.05 16.06 11.49 15.69 L12.72 14.69 Q13.29 14.22 12.6 13.81 Q11.33 13.07 9.69 13.28 Q9.38 13.31 9.17 13.08 C6 9.6 1.57 9.52 1.88 13.06 Z"/>
 </svg>
