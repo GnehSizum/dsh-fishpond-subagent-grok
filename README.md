@@ -2,15 +2,15 @@
 
 <p align="center"><img src="icon.svg" alt="Fishpond Grok subagent logo" width="96" /></p>
 
-<p align="center"><img src="https://img.shields.io/badge/DSH-0.3.0--rc.4-blue?style=flat" alt="DSH" /> <img src="https://img.shields.io/badge/Node.js-24%2B-3c873a?style=flat" alt="Node.js" /> <img src="https://img.shields.io/badge/Grok%20CLI-1.0.116%2B-6b46c1?style=flat" alt="Grok CLI" /> <img src="https://img.shields.io/badge/license-MIT-green?style=flat" alt="License" /></p>
+<p align="center"><img src="https://img.shields.io/badge/DSH-0.4.0--rc.1-blue?style=flat" alt="DSH" /> <img src="https://img.shields.io/badge/Node.js-24%2B-3c873a?style=flat" alt="Node.js" /> <img src="https://img.shields.io/badge/Grok%20CLI-1.0.116%2B-6b46c1?style=flat" alt="Grok CLI" /> <img src="https://img.shields.io/badge/license-MIT-green?style=flat" alt="License" /></p>
 
 <p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
-A local one-shot Grok Build subagent for DSH `0.3.0-rc.4`, using the DSH `subagents` and `subprocess` services. It registers provider `fishpond-grok` and tool `subagent_grok` (`maxDepth: provider-managed`).
+A local one-shot Grok Build subagent for DSH `0.4.0-rc.1`, using the DSH `subagents` and `subprocess` services. It registers provider `fishpond-grok` and tool `subagent_grok` (`maxDepth: provider-managed`).
 
 ## Requirements
 
-- Node.js 24+, DSH `0.3.0-rc.4`, local subprocess service, and system Grok Build CLI 1.0.116+ (not bundled).
+- Node.js 24+, DSH `0.4.0-rc.1`, local subprocess service, and system Grok Build CLI 1.0.116+ (not bundled).
 - Run `grok login` as the same user, then verify with `grok models`. Grok uses its native `~/.grok/auth.json` and `~/.grok/config.toml`; this plugin never reads or copies those credentials.
 
 ## Build and install
