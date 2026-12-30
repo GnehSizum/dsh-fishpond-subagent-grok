@@ -6,11 +6,11 @@
 
 <p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
-一个用于 DSH `0.4.0-rc.1` 的本地一次性 Grok Build 子智能体，通过 DSH 的 `subagents` 和 `subprocess` 服务启动。注册 provider `fishpond-grok` 和工具 `subagent_grok`（`maxDepth: provider-managed`）。
+一个用于 DSH `0.4.0-rc.2` 的本地一次性 Grok Build 子智能体，通过 DSH 的 `subagents` 和 `subprocess` 服务启动。注册 provider `fishpond-grok` 和工具 `subagent_grok`（`maxDepth: provider-managed`）。
 
 ## 前置条件
 
-- Node.js 24+、DSH `0.4.0-rc.1`、本机 subprocess 服务，以及系统 Grok Build CLI 1.0.116+（包内不包含 CLI）。
+- Node.js 24+、DSH `0.4.0-rc.2`、本机 subprocess 服务，以及系统 Grok Build CLI 1.0.116+（包内不包含 CLI）。
 - 用运行 DSH 的同一用户执行 `grok login`，再用 `grok models` 检查。Grok 使用原生 `~/.grok/auth.json` 和 `~/.grok/config.toml`；本插件不读取或复制认证缓存。
 
 ## 构建与安装
